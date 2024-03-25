@@ -1,5 +1,3 @@
-# Recipe syntax
-
 Recipes are written in a subset of markdown with optional frontmatter to specify metadata.
 
 ## Structure
