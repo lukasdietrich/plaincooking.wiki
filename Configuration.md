@@ -16,3 +16,4 @@ Plaincooking is configurable via environmental variables.
 | `PLAINCOOKING_OIDC_CLIENT_ID`               |                       | |
 | `PLAINCOOKING_OIDC_CLIENT_SECRET`           |                       | |
 | `PLAINCOOKING_OIDC_REDIRECT_URL`            |                       | |
+| `PLAINCOOKING_OIDC_SESSION_LIFETIME`        | `2h`                  | |
